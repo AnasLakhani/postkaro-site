@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PostKaro helps you prepare social posts on your computer, schedule supported destinations, and upload videos to your TikTok Inbox.">
+  <meta name="theme-color" content="#143e65">
+  <title>PostKaro — prepare your social posts</title>
+  <link rel="canonical" href="https://anaslakhani.github.io/postkaro-site/">
+  <link rel="icon" href="assets/postkaro-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="PostKaro home"><img src="assets/postkaro-icon.png" alt="" width="44" height="44"><span>PostKaro</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="intro-title">Prepare your posts.<br>Choose where they go.</h1>
+          <p class="lede">PostKaro brings your clips, captions and posting queue together on your computer. Connect your accounts, review each destination and send the posts you choose.</p>
+          <a class="button" href="#how-it-works">See how PostKaro works</a>
+        </div>
+        <figure class="mascot">
+          <img src="assets/postkaro-icon.png" alt="PostKaro’s bluebird postman holding a yellow envelope" width="360" height="360" fetchpriority="high">
+          <figcaption>Your next post starts here.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section workflow" id="how-it-works" aria-labelledby="workflow-title">
+      <div class="section-intro">
+        <h2 id="workflow-title">From a clip to a post</h2>
+        <p>PostKaro runs locally and opens its editor in your browser. Your connected accounts and queue belong to that installation.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Connect your accounts</h3><p>Use each platform’s authorization flow or supported app credentials. Choose which account should receive a post.</p></li>
+        <li><h3>Prepare and review</h3><p>Import your clips, edit the text for each destination and check the platform’s requirements. Enable only the posts you want to send.</p></li>
+        <li><h3>Send or schedule</h3><p>Publish through supported integrations, or choose a time. Keep PostKaro running and your computer awake for destinations that use its local queue.</p></li>
+      </ol>
+    </section>
+
+    <section class="tiktok-note" aria-labelledby="tiktok-title">
+      <div class="section note-inner">
+        <h2 id="tiktok-title">For TikTok, you finish the post.</h2>
+        <div><p>PostKaro uploads a video you select to your <strong>TikTok Inbox</strong>. Open TikTok to review it, add your caption and make the final publishing choice.</p><p>This integration does not automatically publish a public TikTok video. Captions edited in PostKaro are not transferred in the TikTok upload flow.</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="platforms-title">
+      <div class="section-intro">
+        <h2 id="platforms-title">Each destination has its own workflow</h2>
+        <p>The installation documented here includes these integrations. Availability depends on your account, developer app permissions and each platform’s API access.</p>
+      </div>
+      <div class="table-wrap" role="region" aria-label="Platform capabilities" tabindex="0">
+        <table class="platform-table">
+          <thead><tr><th scope="col">Destination</th><th scope="col">What PostKaro prepares or sends</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">YouTube</th><td>Video uploads with titles, descriptions and supported posting settings.</td></tr>
+            <tr><th scope="row">Instagram and Facebook</th><td>Reels for connected Instagram professional accounts and Facebook Pages.</td></tr>
+            <tr><th scope="row">TikTok</th><td>Video uploads to your Inbox, ready for you to finish in TikTok.</td></tr>
+            <tr><th scope="row">Bluesky</th><td>Video posts using a connected account and its app password.</td></tr>
+            <tr><th scope="row">Threads</th><td>Video posts from a public HTTPS video URL that you provide.</td></tr>
+            <tr><th scope="row">Reddit</th><td>Text or link posts to your selected subreddit; local video files are not uploaded.</td></tr>
+            <tr><th scope="row">Pinterest</th><td>Video Pins uploaded to your selected board.</td></tr>
+            <tr><th scope="row">LinkedIn</th><td>Video posts on your connected personal profile.</td></tr>
+            <tr><th scope="row">X</th><td>Video posts with captions, using your developer app and API access.</td></tr>
+            <tr><th scope="row">Quora</th><td>A manual workflow: copy a draft, publish it yourself and record the published link.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section questions" aria-labelledby="questions-title">
+      <h2 id="questions-title">Before you connect</h2>
+      <div class="qa-list">
+        <article><h3>Where are my videos and logins kept?</h3><p>PostKaro stores its queue on your computer and keeps login tokens in an encrypted local vault. Selected content goes to the platforms or media services needed for the destination you choose. See the <a href="privacy.html">Privacy Policy</a> for storage, sharing and deletion details.</p></article>
+        <article><h3>Does scheduling work when my computer is off?</h3><p>Many integrations require the local app to be running at posting time. Platform processing, connectivity and account restrictions can delay or prevent publication. Check the queue and the destination before retrying an uncertain post.</p></article>
+        <article><h3>Do I need a developer app?</h3><p>Several platforms require your own developer app, permissions or approval. Some APIs, including X, may charge for usage. These requirements are set by the platform and are separate from PostKaro.</p></article>
+        <article><h3>How do I get help or installation information?</h3><p>Contact the maintainer through the <a href="https://github.com/AnasLakhani/postkaro-site/issues">PostKaro website repository</a>. Issues are public: do not include passwords, access tokens or private account details.</p></article>
+      </div>
+    </section>
+
+    <section class="section about" aria-labelledby="about-title">
+      <h2 id="about-title">About this PostKaro website</h2>
+      <p>This website and the local installation it documents are maintained by <strong>Anas Lakhani</strong>. The installation is based on the <a href="https://github.com/allthingsaman/PostKaro">original PostKaro project</a> and includes additional integrations. The original project may not contain the same changes.</p>
+      <p>PostKaro is independent of the social platforms listed here.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><p>PostKaro <span>Maintained by Anas Lakhani</span></p><nav aria-label="Footer navigation"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="https://github.com/AnasLakhani/postkaro-site/issues">Contact</a></nav></div>
+  </footer>
+</body>
+</html>

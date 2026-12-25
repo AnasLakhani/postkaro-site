@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How PostKaro handles your accounts, content and local data.">
+  <meta name="theme-color" content="#12345b">
+  <title>Privacy Policy | PostKaro</title>
+  <link rel="canonical" href="https://anaslakhani.github.io/postkaro-site/privacy.html">
+  <link rel="icon" href="assets/postkaro-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="legal">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="./"><img src="assets/postkaro-icon.png" width="44" height="44" alt=""><span>PostKaro</span></a>
+    <nav aria-label="Main navigation">
+      <a href="./">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </div></header>
+  <main id="main" class="policy">
+    <div class="page-heading"><h1>Privacy Policy</h1><p class="lede">How PostKaro handles your accounts, content and local data.</p></div>
+    <article class="policy-body" aria-label="Privacy Policy"><p><em>Last updated: 25 December 2026</em></p>
+<p>Anas Lakhani maintains this PostKaro distribution and informational website. PostKaro runs a
+local web interface on your computer, with no PostKaro cloud account or central post storage.</p>
+<h2 id="information-the-app-uses">Information the app uses</h2>
+<p>PostKaro keeps information needed for account connections and your posting instructions:</p>
+<ul>
+<li>Account identifiers, names, selected destinations such as Pages, boards or subreddits, and
+  connection status. Provider sessions may include profile metadata, such as Bluesky email and
+  verification information.</li>
+<li>App credentials, access tokens, refresh tokens and their expiry dates. These authorize requests
+  to the platforms you connect.</li>
+<li>Selected video file paths, thumbnails, captions, titles, links, posting times, upload identifiers,
+  results, errors and local activity history.</li>
+</ul>
+<p>This information supports drafts, uploads, publishing, connection renewal and status checks.
+The app does not fetch private messages, followers or social analytics. A local authentication
+cookie protects access to the app; it is not an advertising or tracking cookie.</p>
+<h2 id="what-is-sent-to-connected-services">What is sent to connected services</h2>
+<p>Login information goes to the service you connect. Selected content and metadata go to the
+destination you choose. Services also receive normal connection information such as your IP address.</p>
+<ul>
+<li><strong>TikTok:</strong> PostKaro requests <code>user.info.basic</code> and <code>video.upload</code>, reads your account identifier
+  and display name, and uploads selected videos to your TikTok Inbox. You finish editing and
+  publishing in TikTok. Saved captions and titles are not transferred by this upload flow.</li>
+<li><strong>YouTube, Facebook, Instagram, Bluesky, Pinterest, LinkedIn and X:</strong> PostKaro sends supported
+  media and post metadata through their APIs and checks upload or publication status.</li>
+<li><strong>Threads:</strong> PostKaro sends your caption and the public video URL you supply. Meta retrieves
+  the video from that host; the host's privacy practices also apply.</li>
+<li><strong>Reddit:</strong> PostKaro submits a title and text or link to your chosen subreddit. It does not upload
+  the local video file.</li>
+<li><strong>Quora:</strong> There is no account connection or automatic publishing. You copy the draft, publish
+  it yourself and optionally save the published link in PostKaro.</li>
+</ul>
+<p>The app does not send your local queue or platform tokens to this website or to Anas Lakhani.
+Connected services handle received information under their own terms and privacy policies.
+For Google services, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including its Limited Use requirements. PostKaro uses Google data for the requested account and
+posting functions, not for advertising or training AI models.</p>
+<h2 id="storage-retention-and-removal">Storage, retention and removal</h2>
+<p>Platform credentials are encrypted locally, with the key normally in the operating system's
+password store. Without a supported password store, a local key file is used; someone able to read
+both files could access the credentials.</p>
+<p>PostKaro does not encrypt the local SQLite database, settings, media or logs. These remain until
+removed; history is not automatically deleted. Protect your device and backups.</p>
+<p>Disconnecting deletes the local account entry and its tokens; saved developer-app settings,
+drafts and history remain. Where implemented, the app attempts remote revocation; this can fail.
+Pinterest and LinkedIn disconnection removes local credentials only. Revoke permissions directly
+in the platform's account settings when needed. Disconnecting does not delete uploaded or published
+platform content.</p>
+<p>To remove stored accounts, drafts and history, stop PostKaro and delete its data/configuration folders:
+<code>~/Library/Application Support/postkaro</code> on macOS, <code>%LOCALAPPDATA%\postkaro</code> on Windows, or the
+<code>postkaro</code> folders under your XDG data/configuration directories on Linux. Service logs, original
+media and backups elsewhere must be removed separately. Manage platform-held content through that platform.</p>
+<h2 id="website-and-support">Website and support</h2>
+<p>We add no advertising, analytics or tracking tools to the app or this website. GitHub Pages hosts
+the website and may collect technical visit data, including IP addresses and request information,
+under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>.</p>
+<p>If you voluntarily submit a support issue, Anas Lakhani and GitHub receive what you submit; public
+issues can be read by others. Use the <a href="https://github.com/AnasLakhani/postkaro-site/issues">contact page</a> for questions or to request a
+private contact method. Do not post tokens, app secrets, private media or sensitive personal data
+in a public issue. Updated policies will appear here with a revised date.</p></article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner">
+    <p>PostKaro. Website maintained by Anas Lakhani.</p>
+    <nav aria-label="Footer navigation"><a href="./">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="https://github.com/AnasLakhani/postkaro-site/issues">Contact</a></nav>
+  </div></footer>
+</body>
+</html>
